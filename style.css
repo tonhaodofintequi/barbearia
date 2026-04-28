@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1c3d8f, #4a5f8f);
+  color: white;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  background: #fff;
+  color: #1c3d8f;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+/* AGENDAMENTO */
+.agendamento {
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+}
+
+.agendamento h2 {
+  margin-bottom: 30px;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input,
+form select {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background: #4a5f8f;
+  color: white;
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  background: #1c3d8f;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #142c66;
+}
+
+/* SERVIÇOS */
+.servicos {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1c1c1c;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  color: #c59d5f;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #1c1c1c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.preco {
+  display: block;
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #c59d5f;
+}
+
+.preco.destaque {
+  color: #00ff88;
+  font-size: 22px;
+}
